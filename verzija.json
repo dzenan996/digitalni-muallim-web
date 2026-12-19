@@ -1,26 +1,26 @@
 {
   "naziv": "Digitalni muallim",
   "windows": {
-    "verzija": "1.0.3",
+    "verzija": "1.0.4",
     "datum": "2026-12-19",
-    "napomena": "Štampa kartica s PIN-om i šifrom za učenike radi u programu.",
+    "napomena": "Kviz uživo se djeci sam otvori na laptopu i telefonu.",
     "fajlovi": [
       {
         "kod": "muallim",
         "naziv": "Muallim – laptop imama",
-        "link": "https://github.com/dzenan996/digitalni-muallim-web/releases/download/v1.0.3/DM-Muallim-Setup.exe"
+        "link": "https://github.com/dzenan996/digitalni-muallim-web/releases/download/v1.0.4/DM-Muallim-Setup.exe"
       },
       {
         "kod": "ucenik",
         "naziv": "Učenik – dječiji laptopi",
-        "link": "https://github.com/dzenan996/digitalni-muallim-web/releases/download/v1.0.3/DM-Ucenik-Setup.exe"
+        "link": "https://github.com/dzenan996/digitalni-muallim-web/releases/download/v1.0.4/DM-Ucenik-Setup.exe"
       }
     ]
   },
   "android": {
-    "verzija": "1.0.3",
+    "verzija": "1.0.4",
     "datum": "2026-12-19",
-    "napomena": "Štampa kartica s PIN-om i šifrom za učenike radi u programu.",
-    "link": "https://github.com/dzenan996/digitalni-muallim-web/releases/download/v1.0.3/DigitalniMuallim.apk"
+    "napomena": "Kviz uživo se djeci sam otvori na laptopu i telefonu.",
+    "link": "https://github.com/dzenan996/digitalni-muallim-web/releases/download/v1.0.4/DigitalniMuallim.apk"
   }
 }
