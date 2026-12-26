@@ -1,26 +1,26 @@
 {
   "naziv": "Digitalni muallim",
   "windows": {
-    "verzija": "1.1.1",
-    "datum": "2026-12-24",
-    "napomena": "Uklonjen sadržaj s drugih platformi; banka pitanja besplatna (vakuf), muallim sam bira pitanja za kviz.",
+    "verzija": "1.1.2",
+    "datum": "2026-12-26",
+    "napomena": "Priprema za bilo koji dan: prijedlog lekcije po NPP-u, izbor druge lekcije, novi čas kad tog dana nema časa; vraćena lista nadolazećih časova.",
     "fajlovi": [
       {
         "kod": "muallim",
         "naziv": "Muallim – laptop imama",
-        "link": "https://github.com/dzenan996/digitalni-muallim-web/releases/download/v1.1.1/DM-Muallim-Setup.exe"
+        "link": "https://github.com/dzenan996/digitalni-muallim-web/releases/download/v1.1.2/DM-Muallim-Setup.exe"
       },
       {
         "kod": "ucenik",
         "naziv": "Učenik – dječiji laptopi",
-        "link": "https://github.com/dzenan996/digitalni-muallim-web/releases/download/v1.1.1/DM-Ucenik-Setup.exe"
+        "link": "https://github.com/dzenan996/digitalni-muallim-web/releases/download/v1.1.2/DM-Ucenik-Setup.exe"
       }
     ]
   },
   "android": {
-    "verzija": "1.1.1",
-    "datum": "2026-12-24",
-    "napomena": "Uklonjen sadržaj s drugih platformi; banka pitanja besplatna (vakuf), muallim sam bira pitanja za kviz.",
-    "link": "https://github.com/dzenan996/digitalni-muallim-web/releases/download/v1.1.1/DigitalniMuallim.apk"
+    "verzija": "1.1.2",
+    "datum": "2026-12-26",
+    "napomena": "Priprema za bilo koji dan: prijedlog lekcije po NPP-u, izbor druge lekcije, novi čas kad tog dana nema časa; vraćena lista nadolazećih časova.",
+    "link": "https://github.com/dzenan996/digitalni-muallim-web/releases/download/v1.1.2/DigitalniMuallim.apk"
   }
 }
